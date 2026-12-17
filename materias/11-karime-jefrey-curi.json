@@ -1,0 +1,32 @@
+{
+  "chapeu": "Política",
+  "categoria": "Política",
+  "destaque": "Nenhum destaque",
+  "fonte": "Karime Fayad, Jefrey Chiquini e do Tribunal Superior Eleitoral",
+  "link_original": "https://resultados.tse.jus.br/oficial/app/index.html#/eleicao/6257/uf/pr/mu/todos/cargo/5/vis/nominal/resultados",
+  "titulo": "Karime Fayad e Jefrey Chiquini trocam acusações sobre Alexandre Curi e o caso Deltan",
+  "subtitulo": "Ex-prefeita defende Curi, e deputado o acusa de atuar nos bastidores para a cassação de Deltan Dallagnol",
+  "texto": [
+    "A ex-prefeita de Rio Branco do Sul, Karime Fayad (MDB), publicou um vídeo em defesa do presidente da Assembleia Legislativa do Paraná, Alexandre Curi (Republicanos). Na gravação, ela diz que confia nele e torce para que ele \"assuma o mandato de senador\". Curi ficou em terceiro lugar na eleição ao Senado de 2026, com 1.947.135 votos (16,85%), e não foi eleito.",
+    "Em resposta, o político Jefrey Chiquini publicou um vídeo em que acusa Curi de atuar nos bastidores para que o senador eleito Deltan Dallagnol (Novo) seja cassado. Chiquini não apresentou documentos que comprovem a acusação.",
+    "Nos comentários, Karime respondeu: \"Primeiro, busque ser polido. Não seja histérico. Se acalma, nem tudo é na gritaria\". Ela também escreveu que Chiquini \"já até preparou o funeral\" de Deltan.",
+    "## O caso Deltan",
+    "Deltan foi eleito senador pelo Paraná com 2.904.594 votos (25,14%), segundo a apuração do TSE. O TSE suspendeu atos de campanha de Deltan ao Senado, e a decisão foi mantida por 5 votos a 2.",
+    "## Liminares",
+    "Há versões divergentes sobre as decisões em andamento. Uma reportagem afirma que o ministro Flávio Dino pediu manifestação da Justiça Eleitoral antes da diplomação de Deltan. Outra atribui a ministro do STF, Kassio Nunes Marques, uma liminar favorável ao senador eleito. O texto das decisões não foi localizado pelo portal.",
+    "[PENDENTE: resposta de Alexandre Curi ou de sua assessoria, a ser incluída antes da publicação.]",
+    "Com informações de Karime Fayad, Jefrey Chiquini e do Tribunal Superior Eleitoral."
+  ],
+  "foto": {
+    "arquivo": "../assets/fallback-sem-foto-16x9.jpg",
+    "credito": "Imagem ilustrativa"
+  },
+  "redes": {
+    "whatsapp": true,
+    "instagram_post": true,
+    "legenda_instagram": "Karime Fayad defende Alexandre Curi e Jefrey Chiquini a acusa de atuar contra Deltan Dallagnol. Leia a matéria completa no portal.",
+    "instagram_storie": true,
+    "facebook": true,
+    "facebook_texto": "A briga pública entre Karime Fayad e Jefrey Chiquini, o papel de Alexandre Curi e a situação do senador eleito Deltan Dallagnol. Leia a matéria completa no portal."
+  }
+}
